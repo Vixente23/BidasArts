@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photographe – Portfolio</title>
+  <meta name="description" content="Portfolio moderne et professionnel d'un photographe. Mariages, portraits, événements, corporate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo">Bidas Art - Photographer </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#gallery">Galerie</a></li>
+          <li><a href="#pricing">Tarifs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-animate="fade-up">
+          <h1 class="title-xl">Bidas Art - Photographer </h1>
+          <p class="subtitle">Capturer vos moments, raconter vos histoires.</p>
+          <a class="btn btn-accent" href="#gallery">Voir le portfolio</a>
+        </div>
+        <div class="hero-media" data-animate="fade">
+          <img src="img\Background 2.jpg" alt="Photographe avec appareil photo">
+        </div>
+      </div>
+      <div class="gradient-divider"></div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Services</h2>
+        <div class="cards">
+          <article class="card" data-animate="fade-up" style="--d:0s">
+            <h3>Mariages</h3>
+            <p>Saisir l'émotion de votre jour J avec élégance.</p>
+          </article>
+          <article class="card" data-animate="fade-up" style="--d:.05s">
+            <h3>Portraits</h3>
+            <p>Portraits studio ou lifestyle, naturels et authentiques.</p>
+          </article>
+          <article class="card" data-animate="fade-up" style="--d:.1s">
+            <h3>Événements</h3>
+            <p>Couverture discrète et professionnelle de vos événements.</p>
+          </article>
+          <article class="card" data-animate="fade-up" style="--d:.15s">
+            <h3>Corporate</h3>
+            <p>Images de marque, équipes et produits pour vos supports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section alt-bg">
+      <div class="container about-grid">
+        <div class="about-media" data-animate="fade">
+          <img src="img\presente 3.jpg" alt="Portrait du photographe">
+        </div>
+        <div class="about-copy" data-animate="fade-up">
+          <h2 class="section-title">À propos</h2>
+          <p>Je suis Bidas Mba , photographe basé à Libreville, passionné par la lumière et les instants vrais. Mon approche est documentaire et artistique, pour des images vivantes et intemporelles.</p>
+          <ul class="stats">
+            <li><strong>7+</strong> ans d’expérience</li>
+            <li><strong>100+</strong> shootings</li>
+            <li><strong>50K+</strong> photos livrées</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Preview / Gallery -->
+    <section id="gallery" class="gallery section">
+      <div class="container">
+        <div class="gallery-head">
+          <h2 class="section-title" data-animate="fade-up">Portfolio</h2>
+          <div class="filters" role="tablist" aria-label="Filtres de galerie">
+            <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Tout</button>
+            <button class="filter" data-filter="mariages" role="tab">Mariages</button>
+            <button class="filter" data-filter="portraits" role="tab">Portraits</button>
+            <button class="filter" data-filter="evenements" role="tab">Événements</button>
+            <button class="filter" data-filter="corporate" role="tab">Corporate</button>
+          </div>
+        </div>
+        <div class="masonry" id="masonry">
+          <!-- 12 items -->
+          <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 1.jpg" alt="Portrait">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 1.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 1.jpg" alt="Événement">
+          </figure>
+          <figure class="masonry-item" data-category="corporate">
+            <img src="img\corpo 3.jpg" alt="Corporate">
+          </figure>
+          <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 2.jpg" alt="Portrait">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 2.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="corporate">
+            <img src="img\corpo 2.jpg" alt="Corporate">
+          </figure>
+          <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 2.jpg" alt="Événement">
+          </figure>
+          <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 3.jpg" alt="Portrait">
+          </figure>
+          <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 4.jpg" alt="Portrait">
+          </figure>
+          <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 5.jpg" alt="Portrait">
+          </figure>
+           <figure class="masonry-item" data-category="portraits">
+            <img src="img\port 6.jpg" alt="Portrait">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 3.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 4.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 5.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 6.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="mariages">
+            <img src="img\marie 7.jpg" alt="Mariage">
+          </figure>
+          <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 3.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 4.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 5.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 6.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 7.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 8.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 9.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 10.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 11.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 12.jpg" alt="Événement">
+          </figure>
+           <figure class="masonry-item" data-category="evenements">
+            <img src="img\even 13.jpg" alt="Événement">
+          </figure>
+          <figure class="masonry-item" data-category="corporate">
+            <img src="img\corpo 1.jpg" alt="Corporate">
+          </figure>
+        </div>
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox" aria-hidden="true">
+          <button class="lightbox-close" aria-label="Fermer">×</button>
+          <img class="lightbox-img" alt="Agrandissement">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials section alt-bg">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Témoignages</h2>
+        <div class="slider" aria-roledescription="carousel">
+          <div class="slides">
+            <article class="slide is-active">
+              <p>“C’est vraiment beau !”</p>
+              <span class="author">— Nathan Ndong</span>
+            </article>
+            <article class="slide">
+              <p>“Professionnel et créatif, parfait pour nos portraits d’équipe.”</p>
+              <span class="author">— NIM Agency</span>
+            </article>
+            <article class="slide">
+              <p>“Il a su capter l’essence de notre événement, bravo.”</p>
+              <span class="author">— Clara Events</span>
+            </article>
+          </div>
+          <div class="dots" role="tablist" aria-label="Slides">
+            <button class="dot is-active" aria-selected="true"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing section">
+      <div class="container">
+        <h2 class="section-title" data-animate="fade-up">Tarifs</h2>
+        <div class="price-grid">
+          <div class="price-card" data-animate="fade-up">
+            <h3>Essentiel</h3>
+            <p class="price">150 000 FCFA</p>
+            <ul>
+              <li>2 heures</li>
+              <li>30 photos retouchées</li>
+              <li>Galerie en ligne</li>
+            </ul>
+            <a class="btn ghost" href="#contact">Réserver</a>
+          </div>
+          <div class="price-card featured" data-animate="fade-up" style="--d:.05s">
+            <h3>Standard</h3>
+            <p class="price">300 000 FCFA</p>
+            <ul>
+              <li>4 heures</li>
+              <li>80 photos retouchées</li>
+              <li>Album 20 pages</li>
+            </ul>
+            <a class="btn btn-accent" href="#contact">Réserver</a>
+          </div>
+          <div class="price-card" data-animate="fade-up" style="--d:.1s">
+            <h3>Premium</h3>
+            <p class="price">550 000 FCFA</p>
+            <ul>
+              <li>Journée complète</li>
+              <li>150 photos retouchées</li>
+              <li>Album 40 pages</li>
+            </ul>
+            <a class="btn ghost" href="#contact">Réserver</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section alt-bg">
+      <div class="container contact-grid">
+        <div class="contact-form" data-animate="fade-up">
+          <h2 class="section-title">Contact</h2>
+          <form action="#" method="post" novalidate>
+            <div class="field">
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" placeholder="Votre nom" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="vous@exemple.com" required>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Parlez-moi de votre projet…" required></textarea>
+            </div>
+            <button class="btn btn-accent" type="submit">Envoyer</button>
+          </form>
+        </div>
+        <div class="contact-info" data-animate="fade">
+          <div class="map-wrap">
+            <iframe title="Google Map Libreville" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63828.42425793114!2d9.389!3d0.416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sLibreville!5e0!3m2!1sfr!2sga!4v1700000000000">
+            </iframe>
+          </div>
+          <ul class="info">
+            <li>Email : <a href="mailto:contact@johndoe.com">contact@ Bidas Art.com</a></li>
+            <li>Tél : <a href="tel:+241000000">+241 00 00 00</a></li>
+            <li>Instagram : <a href="#">Bidas Art</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <p>© <span id="year"></span> Bidas Art - Photographer. Tous droits réservés.</p>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Behance">Behance</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="Retour en haut">↑</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
